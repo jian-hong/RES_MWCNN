@@ -1,0 +1,15 @@
+# Ignore Python environment
+myenv/
+
+# Ignore Data and databases
+Data/
+*.csv
+*.zip
+*.mat
+
+# Ignore cache files
+__pycache__/
+*.pyc
+
+# Ignore specific nested folders if needed (based on your screenshot)
+New folder (2)/Data/
